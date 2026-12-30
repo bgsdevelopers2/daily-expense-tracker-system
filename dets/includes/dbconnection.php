@@ -3,6 +3,11 @@
  * Cloudflare D1 Database Connection & Query Helper
  */
 
+if (defined('D1_CONNECTION_LOADED')) {
+    return;
+}
+define('D1_CONNECTION_LOADED', true);
+
 // Load local .env file if present (for local development)
 $envPaths = [
     __DIR__ . '/../../.env',

@@ -1,7 +1,9 @@
 <?php
-session_start();
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 error_reporting(0);
-include('includes/dbconnection.php');
+include_once('includes/dbconnection.php');
 ?>
 
 <nav class="navbar navbar-custom navbar-fixed-top" role="navigation">
