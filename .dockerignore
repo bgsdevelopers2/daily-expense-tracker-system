@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+.env.example
+README.md
+dets/Readme.txt
+dets/detsdb.sql
+dets/detsdb_d1.sql
+dets/sass/.sass-cache

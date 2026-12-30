@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: daily-expense-tracker
+    runtime: docker
+    plan: free
+    healthCheckPath: /index.php
+    envVars:
+      - key: CF_ACCOUNT_ID
+        value: f8fcd50e9943a75283fb7cd69d0b7c30
+      - key: CF_DATABASE_ID
+        value: a4bb7e1a-479a-412c-849c-314f9fa9f06b
+      - key: CF_API_TOKEN
+        sync: false
